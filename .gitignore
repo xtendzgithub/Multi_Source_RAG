@@ -1,0 +1,11 @@
+.env
+Mvenv/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+data/faiss_index/
+data/*.faiss
+data/*.pkl
+Multi-Source-RAG/
